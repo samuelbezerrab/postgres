@@ -1,0 +1,63 @@
+# Docker volumes and data
+postgres_data/
+postgres_wal/
+postgres_backups/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+log/
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+*.sql.gz
+*.dump
+
+# PostgreSQL specific
+pg_log/
+postgresql.log
+postgresql-*.log
+
+# Docker specific
+.dockerignore
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node modules (if using any Node.js tools)
+node_modules/
+
+# Python cache (if using any Python scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Local configuration overrides
+docker-compose.override.yml
+docker-compose.local.yml
